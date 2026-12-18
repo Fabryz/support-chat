@@ -8,8 +8,6 @@ A simple chat system with private messages, using Node.js and Socket.io.
 Features
 --------
 
-Test it yourself with the [working app on Heroku](https://mannaggia-alle-lepri-imperiali.herokuapp.com/)! 
-
 * Realtime user join/quit events
 * Chat with everyone or private chat with a single user
 * Connected users list
@@ -20,14 +18,14 @@ Test it yourself with the [working app on Heroku](https://mannaggia-alle-lepri-i
 Requirements
 ------------
 
-* [Node.js v14](http://nodejs.org/)
+* [Node.js v22](http://nodejs.org/)
 * [Npm](http://npmjs.org/)
 * [NVM](https://github.com/nvm-sh/nvm) (optional)
 
 Modules:
 
 * [Socket.io v4](http://socket.io/)
-* [Express v4](http://expressjs.com/)
+* [Express v5](http://expressjs.com/)
 * [Nodemon](https://nodemon.io/) (development module)
 
 How to install
